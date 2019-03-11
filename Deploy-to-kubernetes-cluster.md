@@ -1,0 +1,5 @@
+- build the project (depends on project needs - `npm run build` for the lettuce ui)
+- push container to repo
+  - 
+- push deployment to kubernetes
+  - 
